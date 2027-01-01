@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.csv
+*.md
+.venv/
+venv/
+.git/
+.gitignore
+.env
+docker-compose*
